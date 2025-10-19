@@ -400,7 +400,7 @@ body.dark .foto{
   .trilho {
     width: 90px;
     height: 40px;
-    margin: 0 auto; /* centraliza */
+    margin: 0 auto; 
     position: relative;
     display: flex;
     align-items: center;
@@ -425,10 +425,8 @@ body.dark .foto{
   .trilho.dark .indicador {
     left: 80px;
     width: 15px;
-    
   }
 
-  /* =============== CONTAINER GERAL =============== */
   .container {
     width: 92%;
     max-width: 100%;
@@ -436,28 +434,26 @@ body.dark .foto{
     box-sizing: border-box;
   }
 
-  /* =============== PROJETOS =============== */
+ 
   .projeto {
     grid-template-columns: 1fr;
     gap: 1.2rem;
   }
 
   .caixa {
-    width: 100%;              /* ocupa toda a largura */
-    max-width: 100%;          /* evita ultrapassar a tela */
-    height: auto;             /* altura automática */
+    width: 100%;             
+    max-width: 100%;         
+    height: auto;            
     padding: 15px;
     box-sizing: border-box;
-    margin: 0 auto 30px auto; /* centraliza e dá espaçamento inferior */
+    margin: 0 auto 30px auto; 
   }
 
-  /* =============== IMAGEM DE PERFIL =============== */
   .foto {
     width: 180px;
     height: auto;
   }
 
-  /* =============== NAV LINKS =============== */
   .nav-links {
     gap: 12px;
     flex-wrap: wrap;
@@ -468,3 +464,4 @@ body.dark .foto{
     font-size: 16px;
   }
 }
+
